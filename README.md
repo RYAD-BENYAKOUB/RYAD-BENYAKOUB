@@ -33,11 +33,11 @@
 ### 🌐 Connect with Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/mohammed-ryad-benyakoub/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/mohammed-ryad-benyakoub/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://www.instagram.com/this.is.ryad/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" height="45" alt="Instagram"/>
+  <a href="https://www.instagram.com/this.is.ryad/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
 
@@ -47,28 +47,32 @@
 
 **💻 Frontend Development**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap" alt="Frontend Technologies"/>
 </p>
 
 **⚙️ Backend Development**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,java,python" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,laravel,java,python,c" alt="Backend Technologies"/>
 </p>
 
 **🗄️ Databases & Data Engineering**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" alt="Databases"/>
 </p>
 
-- Talend | Apache Spark | Hadoop Ecosystem | ETL | Data Warehousing
+- 🔄 Talend
+- ⚡ Apache Spark
+- 🐘 Hadoop Ecosystem
+- 📊 ETL & Data Warehousing
+- 📈 Business Intelligence & OLAP
 
 **☁️ Tools & Platforms**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,aws" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker" alt="Tools and Platforms"/>
 </p>
 
 ---
@@ -121,12 +125,23 @@ A Data Warehousing and Business Intelligence project.
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RYAD-BENYAKOUB&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="180" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RYAD-BENYAKOUB&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=RYAD-BENYAKOUB&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    height="180"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=RYAD-BENYAKOUB&layout=compact&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Top Languages"
+  />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=RYAD-BENYAKOUB&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img
+    src="https://streak-stats.demolab.com?user=RYAD-BENYAKOUB&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
 </p>
 
 ---
@@ -134,7 +149,10 @@ A Data Warehousing and Business Intelligence project.
 ### 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RYAD-BENYAKOUB/RYAD-BENYAKOUB/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+  <img
+    src="https://raw.githubusercontent.com/RYAD-BENYAKOUB/RYAD-BENYAKOUB/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+  />
 </p>
 
 ---
