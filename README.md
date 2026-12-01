@@ -1,104 +1,148 @@
-<h1 align="center">Hi 👋, I'm Mohammed Ryad Benyakoub</h1>
-<h3 align="center">🚀 Fullstack Developer | Data & Cloud Enthusiast 🇩🇿</h3>
+# Hi 👋, I'm Mohammed Ryad Benyakoub
+
+<h3 align="center">🚀 Full-Stack Developer | Data & Cloud Enthusiast 🇩🇿</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?lines=Fullstack+Developer;Laravel+%7C+PHP+%7C+JavaScript;Data+%26+Cloud+Enthusiast;Always+Learning+🚀&center=true&width=500&height=45">
+  <code>Laravel</code> &nbsp;|&nbsp; <code>PHP</code> &nbsp;|&nbsp; <code>JavaScript</code> &nbsp;|&nbsp; <code>React</code> &nbsp;|&nbsp; <code>Next.js</code>
 </p>
 
 ---
 
 ### 👨‍💻 About Me
-- 🎓 Computer Science student  
-- 💻 Fullstack developer (**Laravel, PHP, JS**)  
-- 🌱 Currently learning **Advanced Laravel, Supabase & AWS**  
-- 📊 Passionate about **Data Warehousing & ETL (Talend)**  
-- 🌍 Building a **Tourism Recommendation Platform (Algeria)**  
-- ⚡ Goal: Create scalable & impactful systems  
+
+- 💻 Full-Stack Developer passionate about building useful digital products.
+- 🎓 Computer Science background — Information Systems & Data.
+- 🚀 Developing modern web applications and RESTful APIs.
+- 🌍 Building **WINNROUH**, a platform for discovering and exploring Algeria.
+- 🤝 Delivered real-world web projects in collaboration with other developers.
+- 📊 Exploring Data Engineering, Big Data, ETL and Business Intelligence.
+- ☁️ Interested in Cloud Computing, scalable architectures and AI.
+- ⚡ My goal: Build impactful products and turn ideas into reality.
 
 ---
 
-### 📫 Contact Me
-- 📧 **ryadbenyakoub@gmail.com**
-- 💼 LinkedIn: https://linkedin.com/in/mohammed-ryad-benyakoub  
+### 📬 Contact Me
+
+- 📧 Email: [ryadbenyakoub@gmail.com](mailto:ryadbenyakoub@gmail.com)
+- 💼 LinkedIn: [Mohammed Ryad Benyakoub](https://www.linkedin.com/in/mohammed-ryad-benyakoub/)
+- 📸 Instagram: [@this.is.ryad](https://www.instagram.com/this.is.ryad/)
+- 🐙 GitHub: [@RYAD-BENYAKOUB](https://github.com/RYAD-BENYAKOUB)
 
 ---
 
 ### 🌐 Connect with Me
+
 <p align="left">
-<a href="https://linkedin.com/in/mohammed-ryad-benyakoub"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-<a href="https://instagram.com/this.is.ryad"><img src="https://skillicons.dev/icons?i=instagram" /></a>
-<a href="https://fb.com/benyakoub.mohammed.ryad"><img src="https://skillicons.dev/icons?i=facebook" /></a>
+  <a href="https://www.linkedin.com/in/mohammed-ryad-benyakoub/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/this.is.ryad/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram" height="45" alt="Instagram"/>
+  </a>
 </p>
 
 ---
 
 ### 🛠️ Tech Stack
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,bootstrap,java,python,c,mysql,postgres,git,nginx" />
+
+**💻 Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap" />
 </p>
 
----
+**⚙️ Backend Development**
 
-### 📊 GitHub Stats
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=RYAD-BENYAKOUB&show_icons=true&theme=tokyonight" height="150"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=RYAD-BENYAKOUB&theme=tokyonight" height="150"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,java,python" />
 </p>
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RYAD-BENYAKOUB&layout=compact&theme=tokyonight" height="150"/>
+**🗄️ Databases & Data Engineering**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" />
+</p>
+
+- Talend | Apache Spark | Hadoop Ecosystem | ETL | Data Warehousing
+
+**☁️ Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,aws" />
 </p>
 
 ---
 
 ### 🚀 Featured Projects
 
-#### 🌍 Tourism Recommendation Platform
+#### 🌍 WINNROUH — Tourism Discovery Platform
 
-::contentReference[oaicite:0]{index=0}
+An ambitious project focused on helping people discover Algeria through personalized tourism recommendations.
 
-- Smart recommendation system for tourists in Algeria  
-- Built with **Laravel + MySQL**  
-- هدف: améliorer l’expérience touristique  
+- 🧭 Discover destinations and hidden gems across Algeria.
+- 🤖 Personalized recommendation system.
+- 🌐 Multilingual experience: Arabic, French and English.
+- ⚙️ Backend: Laravel REST API.
+- 💻 Frontend: Next.js.
+
+#### 🏝️ DAWN & SEA — Tourism Recommendation System
+
+Academic project focused on improving the tourism experience in Algeria.
+
+- 🌍 Tourism recommendation platform.
+- 🧠 Recommendation-oriented system.
+- ⚙️ Built with Laravel and MySQL.
+
+🔗 [GitHub Repository](https://github.com/RYAD-BENYAKOUB/DAWN-SEA)
+
+#### 🏢 Cellular Voyages & Immo — Client Project
+
+A real-world website developed in collaboration with **Souak Imad**.
+
+- 💼 Client-oriented web development.
+- 🎨 Modern website and user experience.
+- 🤝 Collaborative development.
+
+🔗 [Visit Website](https://www.cellularvoyages-immo.com/en)
+
+#### 📊 Decision Making System — Book Store
+
+A Data Warehousing and Business Intelligence project.
+
+- 🔄 ETL processes using Talend.
+- 📚 Data Warehouse design.
+- 📈 OLAP, dimensions and fact tables.
+- 📊 Sales analysis and decision support.
+
+🔗 [GitHub Repository](https://github.com/RYAD-BENYAKOUB/a-decision-making-system-for-a-bookstore)
 
 ---
 
-#### 📚 Decision Making System (Book Store)
+### 📊 GitHub Stats
 
-::contentReference[oaicite:1]{index=1}
-
-- Data warehouse + ETL (Talend)  
-- Analyse des ventes & prise de décision  
-- Concepts: **OLAP, dimensions, table de faits**  
-
----
-
-#### ☁️ Cloud & AWS Labs
-
-::contentReference[oaicite:2]{index=2}
-
-- Deployment avec **EC2 + RDS**  
-- Sécurité & connexion SSL  
-- Pratique réelle du cloud  
-
----
-
-### 📊 Interests
-- Data Engineering & ETL  
-- Cloud Computing (AWS)  
-- Backend Architecture  
-- Decision Support Systems  
-
----
-
-### ⚡ Fun Fact
 <p align="center">
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="200"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=RYAD-BENYAKOUB&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="180" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RYAD-BENYAKOUB&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
 </p>
 
-> Always building, always learning 🚀
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=RYAD-BENYAKOUB&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
 
 ---
 
-### 🧠 Quote
-> "Code. Learn. Build. Repeat."
+### 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RYAD-BENYAKOUB/RYAD-BENYAKOUB/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+</p>
+
+---
+
+<p align="center">
+  <i>💡 "Great things are built one commit at a time."</i>
+</p>
+
+<p align="center">
+  ⭐ From <a href="https://github.com/RYAD-BENYAKOUB">RYAD-BENYAKOUB</a> with ❤️
+</p>
