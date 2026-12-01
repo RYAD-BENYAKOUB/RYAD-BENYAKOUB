@@ -3,7 +3,11 @@
 <h3 align="center">🚀 Full-Stack Developer | Data & Cloud Enthusiast 🇩🇿</h3>
 
 <p align="center">
-  <code>Laravel</code> &nbsp;|&nbsp; <code>PHP</code> &nbsp;|&nbsp; <code>JavaScript</code> &nbsp;|&nbsp; <code>React</code> &nbsp;|&nbsp; <code>Next.js</code>
+  <code>Laravel</code> &nbsp;|&nbsp;
+  <code>PHP</code> &nbsp;|&nbsp;
+  <code>JavaScript</code> &nbsp;|&nbsp;
+  <code>React</code> &nbsp;|&nbsp;
+  <code>Next.js</code>
 </p>
 
 ---
@@ -11,20 +15,20 @@
 ### 👨‍💻 About Me
 
 - 💻 Full-Stack Developer passionate about building useful digital products.
-- 🎓 Computer Science background — Information Systems & Data.
+- 🎓 Computer Science student focused on Information Systems & Data.
 - 🚀 Developing modern web applications and RESTful APIs.
-- 🌍 Building **WINNROUH**, a platform for discovering and exploring Algeria.
-- 🤝 Delivered real-world web projects in collaboration with other developers.
-- 📊 Exploring Data Engineering, Big Data, ETL and Business Intelligence.
-- ☁️ Interested in Cloud Computing, scalable architectures and AI.
-- ⚡ My goal: Build impactful products and turn ideas into reality.
+- 🌍 Building **WINNROUH**, a tourism discovery platform for Algeria.
+- 🤝 Working on real-world client projects through collaboration.
+- 📊 Interested in Data Engineering, Big Data, ETL and Business Intelligence.
+- ☁️ Exploring Cloud Computing, scalable architectures and AI.
+- ⚡ My goal: Turn ideas into impactful digital products.
 
 ---
 
 ### 📬 Contact Me
 
 - 📧 Email: [ryadbenyakoub@gmail.com](mailto:ryadbenyakoub@gmail.com)
-- 💼 LinkedIn: [Mohammed Ryad Benyakoub](https://www.linkedin.com/in/mohammed-ryad-benyakoub/)
+- 💼 LinkedIn: [Mohammed Ryad Benyakoub](https://www.linkedin.com/in/mohammed-ryad-benyakoub-0b16bb343/)
 - 📸 Instagram: [@this.is.ryad](https://www.instagram.com/this.is.ryad/)
 - 🐙 GitHub: [@RYAD-BENYAKOUB](https://github.com/RYAD-BENYAKOUB)
 
@@ -33,7 +37,7 @@
 ### 🌐 Connect with Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/mohammed-ryad-benyakoub/">
+  <a href="https://www.linkedin.com/in/mohammed-ryad-benyakoub-0b16bb343/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://www.instagram.com/this.is.ryad/">
@@ -69,10 +73,10 @@
 - 📊 ETL & Data Warehousing
 - 📈 Business Intelligence & OLAP
 
-**☁️ Tools & Platforms**
+**🔧 Tools & Platforms**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker" alt="Tools and Platforms"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Tools and Platforms"/>
 </p>
 
 ---
@@ -84,14 +88,14 @@
 An ambitious project focused on helping people discover Algeria through personalized tourism recommendations.
 
 - 🧭 Discover destinations and hidden gems across Algeria.
-- 🤖 Personalized recommendation system.
+- 🤖 Personalized tourism recommendation system.
 - 🌐 Multilingual experience: Arabic, French and English.
 - ⚙️ Backend: Laravel REST API.
 - 💻 Frontend: Next.js.
 
 #### 🏝️ DAWN & SEA — Tourism Recommendation System
 
-Academic project focused on improving the tourism experience in Algeria.
+An academic project focused on improving the tourism experience in Algeria.
 
 - 🌍 Tourism recommendation platform.
 - 🧠 Recommendation-oriented system.
@@ -120,39 +124,60 @@ A Data Warehousing and Business Intelligence project.
 
 🔗 [GitHub Repository](https://github.com/RYAD-BENYAKOUB/a-decision-making-system-for-a-bookstore)
 
----
+#### 🖼️ Content-Based Image Retrieval — CBIR
 
-### 📊 GitHub Stats
+An academic project exploring image retrieval using pre-trained deep learning networks.
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=RYAD-BENYAKOUB&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-    height="180"
-    alt="GitHub Stats"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=RYAD-BENYAKOUB&layout=compact&theme=tokyonight&hide_border=true"
-    height="180"
-    alt="Top Languages"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=RYAD-BENYAKOUB&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-  />
-</p>
+- 🗂️ Corel-1K image dataset.
+- 🧠 Deep feature extraction using pre-trained CNNs.
+- 🔍 Image similarity using Cosine and Euclidean distances.
+- ⚡ Feature extraction without model training.
 
 ---
 
-### 🐍 Contribution Activity
+### 📊 GitHub Statistics
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/RYAD-BENYAKOUB/RYAD-BENYAKOUB/output/github-contribution-grid-snake-dark.svg"
-    alt="GitHub Contribution Snake"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg"/>
+    <img src="./assets/overview.light.svg" alt="GitHub Overview Statistics" width="100%"/>
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg"/>
+    <img src="./assets/languages.light.svg" alt="Most Used Programming Languages" width="100%"/>
+  </picture>
+</p>
+
+---
+
+### 🔥 Contribution Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg"/>
+    <img src="./assets/contributions.light.svg" alt="GitHub Contributions and Streaks" width="100%"/>
+  </picture>
+</p>
+
+---
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/RYAD-BENYAKOUB/RYAD-BENYAKOUB/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/RYAD-BENYAKOUB/RYAD-BENYAKOUB/output/github-contribution-grid-snake.svg"/>
+    <img
+      src="https://raw.githubusercontent.com/RYAD-BENYAKOUB/RYAD-BENYAKOUB/output/github-contribution-grid-snake.svg"
+      alt="GitHub Contribution Snake"
+      width="100%"
+    />
+  </picture>
 </p>
 
 ---
